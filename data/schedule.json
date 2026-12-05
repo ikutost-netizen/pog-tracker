@@ -1,65 +1,59 @@
 {
   "nextWeek": {
-    "weekLabel": "11/28〜30週",
-    "dateRange": "2026-11-28〜2026-11-30",
+    "weekLabel": "12/5〜6週",
+    "dateRange": "2026-12-05〜2026-12-06",
     "entries": [
       {
-        "date": "2026-11-28",
-        "venue": "京都",
-        "distance": "芝2000m",
-        "raceName": "京都2歳ステークス（G3）",
-        "horses": [
-          { "horse": "ノヴァヴェローチェ", "memberId": "kato", "jockey": "北村友一" }
-        ],
-        "consideration": [],
-        "comment": "加藤のノヴァヴェローチェ（北村友）が単独でG3に挑む——フォコンノワール回避で一騎打ちの直接対決は消えたが、G3 1〜2着は収得賞金対象で12/26ホープフルS（G1）前の重要な前哨戦。ここで結果を出せれば加藤の逆転シナリオが見えてくる。",
-        "classicRoadmapId": null
-      },
-      {
-        "date": "2026-11-29",
-        "venue": "東京",
-        "distance": "芝1600m",
-        "raceName": "2歳新馬戦",
-        "horses": [
-          { "horse": "レジューノワール", "memberId": "kato", "jockey": "ルメール" }
-        ],
-        "consideration": [],
-        "comment": "加藤のレジューノワール（ルメール）が東京芝1600mでデビュー——ルメール起用は陣営の自信の表れ。G3翌日の日曜、加藤陣営に連日の朗報が届くか。",
-        "classicRoadmapId": null
-      },
-      {
-        "date": "2026-11-30",
-        "venue": "東京",
-        "distance": "芝2000m",
+        "date": "2026-12-05",
+        "venue": "中山",
+        "distance": "ダ1800m",
         "raceName": "2歳未勝利戦",
         "horses": [
-          { "horse": "サトノフルーク", "memberId": "hirose", "jockey": "モレイラ" }
+          { "horse": "マルスレジーナ", "memberId": "hiraoka", "jockey": "ルメール" }
         ],
         "consideration": [],
-        "comment": "廣瀬のサトノフルーク（モレイラ）が東京芝2000m未勝利戦に登場——ルメール招聘で東スポ杯勝ちのオンユアマークスを輩出した舞台、同日の祝日開催で廣瀬の2位確立に弾みをつけられるか。",
+        "comment": "平岡のマルスレジーナ（ルメール）が中山ダ1800mの未勝利戦に挑む——芝での苦戦を経てのダート転換という大胆な路線変更。ルメール招聘は陣営の必勝態勢を物語る。",
+        "classicRoadmapId": null
+      },
+      {
+        "date": "2026-12-05",
+        "venue": "中京",
+        "distance": "芝1600m",
+        "raceName": "2歳未勝利戦",
+        "horses": [
+          { "horse": "ジャンゴッド", "memberId": "aoki", "jockey": "鮫島克也" }
+        ],
+        "consideration": [],
+        "comment": "青木のジャンゴッド（鮫島）が中京芝1600mの未勝利戦に挑む——同日インテルラゴスとの二頭体制で中京を制圧にかかる青木陣営の攻勢だ。",
+        "classicRoadmapId": null
+      },
+      {
+        "date": "2026-12-05",
+        "venue": "中京",
+        "distance": "芝1600m",
+        "raceName": "こうやまき賞（1勝クラス）",
+        "horses": [
+          { "horse": "インテルラゴス", "memberId": "aoki", "jockey": "石川裕紀人" }
+        ],
+        "consideration": [],
+        "comment": "2歳未勝利を制して+590Pを積んだ青木のインテルラゴス（石川）が1勝クラスのこうやまき賞に挑む——同日ジャンゴッドとの二頭同時出走で青木が大量加点を狙う。",
+        "classicRoadmapId": null
+      },
+      {
+        "date": "2026-12-06",
+        "venue": "中山",
+        "distance": "芝1800m",
+        "raceName": "2歳未勝利戦",
+        "horses": [
+          { "horse": "リボンロード", "memberId": "hirose", "jockey": "マーカンド" }
+        ],
+        "consideration": [],
+        "comment": "廣瀬のリボンロード（マーカンド）が中山芝1800mの未勝利戦に登場——マーカンド騎乗で廣瀬の2位確立に弾みをつけられるか。",
         "classicRoadmapId": null
       }
     ]
   },
   "upcoming": [
-    {
-      "weekLabel": "12/5週",
-      "dateRange": "2026-12-05〜2026-12-06",
-      "entries": [
-        {
-          "date": "2026-12-05",
-          "venue": "中京",
-          "distance": "芝1600m",
-          "raceName": "こうやまき賞（1勝クラス）",
-          "horses": [
-            { "horse": "インテルラゴス", "memberId": "aoki", "jockey": "石川裕紀人" }
-          ],
-          "consideration": [],
-          "comment": "2歳未勝利を制して590Pを積んだ青木のインテルラゴス（石川）が1勝クラスに挑戦——中京芝1600mの左回りマイルで連勝を狙う。",
-          "classicRoadmapId": null
-        }
-      ]
-    },
     {
       "weekLabel": "12/12〜13週",
       "dateRange": "2026-12-12〜2026-12-13",
@@ -70,23 +64,10 @@
           "distance": "芝1800m",
           "raceName": "2歳未勝利戦",
           "horses": [
-            { "horse": "ベルコート", "memberId": "hirose" }
+            { "horse": "ベルコート", "memberId": "hirose", "jockey": "川田将雅" }
           ],
           "consideration": [],
-          "comment": "廣瀬のベルコートが阪神芝1800m未勝利戦に挑戦——新馬3着からの次走で初勝利を狙う。",
-          "classicRoadmapId": null
-        },
-        {
-          "date": "2026-12-12",
-          "venue": "阪神",
-          "distance": "芝2000m",
-          "raceName": "エリカ賞（1勝クラス）",
-          "horses": [
-            { "horse": "ホウオウモノポリー",   "memberId": "hiraoka", "note": "回避濃厚・成長を促す方針" },
-            { "horse": "ダノンカンタービレ", "memberId": "hiraoka", "note": "ホープフルSとの両睨み" }
-          ],
-          "consideration": [],
-          "comment": "平岡のホウオウモノポリーは回避が濃厚（成長を促す方針）となり、ダノンカンタービレ（ホープフルSとの両睨み）が主力としてエリカ賞に挑む格好。同週リサナウトの阪神JF（G1）と合わせ平岡の12月は一気に正念場を迎える。",
+          "comment": "廣瀬のベルコートが川田将雅鞍上で阪神芝1800m未勝利戦に再挑戦——新馬3着から一段階成長しての巻き返しを期待。",
           "classicRoadmapId": null
         },
         {
@@ -95,10 +76,10 @@
           "distance": "芝1600m",
           "raceName": "阪神ジュベナイルフィリーズ（G1）",
           "horses": [
-            { "horse": "リサナウト", "memberId": "hiraoka" }
+            { "horse": "リサナウト", "memberId": "hiraoka", "jockey": "坂井瑠星", "note": "8/13の確率で抽選" }
           ],
           "consideration": [],
-          "comment": "平岡の最大の刺客・リサナウトが牝馬G1に挑む——サフラン賞2着の実績を携えての大舞台。G1を制すれば「クラシック職人」の名は伊達ではないと証明される歴史的な一戦だ。",
+          "comment": "平岡の最大の刺客・リサナウト（坂井）が牝馬G1に挑む——サフラン賞2着の実績を携えての大舞台、抽選（8/13）をクリアすれば「クラシック職人」の名を証明する歴史的一戦だ。G1 1〜2着が収得賞金対象で、ここを勝てれば廣瀬（8,664P）逆転も現実的だ。",
           "classicRoadmapId": null
         }
       ]
@@ -113,30 +94,31 @@
           "distance": "芝1600m",
           "raceName": "ひいらぎ賞（1勝クラス）",
           "horses": [
-            { "horse": "アヴィアトーレ", "memberId": "kato" }
+            { "horse": "アヴィアトーレ", "memberId": "kato" },
+            { "horse": "フィリオソラーレ", "memberId": "hiraoka", "note": "朝日杯FS撤退・ひいらぎ賞に変更" }
           ],
           "consideration": [],
-          "comment": "加藤の古参・アヴィアトーレが1勝クラスのひいらぎ賞に挑む——今季序盤に+780Pで加藤の逆転劇を演じた馬が年末に再登場。ホープフルS前の勢いをつけるための一戦だ。",
-          "classicRoadmapId": null
-        },
-        {
-          "date": "2026-12-20",
-          "venue": "阪神",
-          "distance": "芝1600m",
-          "raceName": "朝日杯フューチュリティS（G1）",
-          "horses": [
-            { "horse": "フィリオソラーレ", "memberId": "hiraoka" }
-          ],
-          "consideration": [],
-          "comment": "平岡の最有力候補・フィリオソラーレがG1の大舞台に挑む——サウジアラビアRC(G3) 3着の実績から一気にG1という大胆な路線選択。阪神JF（G1）リサナウト翌週の連続G1攻勢で平岡は週末2連発のビッグドリームに挑む。G1 1〜2着が収得賞金対象で、ここで結果を出せれば廣瀬（8,074P）逆転も現実的だ。",
+          "comment": "加藤のアヴィアトーレと平岡のフィリオソラーレ（朝日杯FS撤退）が1勝クラスのひいらぎ賞で直接対決——加藤にとってはホープフルS前の前哨戦、平岡にとっては年末最後の得点機会。ここを勝てば2頭ともホープフルSへの弾みとなる。",
           "classicRoadmapId": null
         }
       ]
     },
     {
-      "weekLabel": "12/26週",
+      "weekLabel": "12/26〜27週",
       "dateRange": "2026-12-26〜2026-12-27",
       "entries": [
+        {
+          "date": "2026-12-26",
+          "venue": "阪神",
+          "distance": "芝1400m",
+          "raceName": "万両賞（1勝クラス）",
+          "horses": [
+            { "horse": "サンタンジェロ", "memberId": "aoki" }
+          ],
+          "consideration": [],
+          "comment": "青木のサンタンジェロが阪神芝1400mの万両賞（1勝クラス）に挑む——ホープフルS当日の年末加点機会だ。",
+          "classicRoadmapId": null
+        },
         {
           "date": "2026-12-26",
           "venue": "中山",
@@ -144,11 +126,12 @@
           "raceName": "ホープフルステークス（G1）",
           "horses": [
             { "horse": "スタースポット",     "memberId": "kato" },
-            { "horse": "ダノンカンタービレ", "memberId": "hiraoka", "note": "エリカ賞との両睨み" },
+            { "horse": "ノヴァヴェローチェ", "memberId": "kato", "note": "体調問題なければ参戦" },
+            { "horse": "ダノンカンタービレ", "memberId": "hiraoka", "note": "エリカ賞撤退・ホープフルS一本化" },
             { "horse": "オンユアマークス",   "memberId": "yori" }
           ],
           "consideration": [],
-          "comment": "東スポ杯制覇のオンユアマークス（依里）が、加藤のスタースポットと平岡のダノンカンタービレ（エリカ賞との両睨み）を相手に年末G1でも立ちはだかる。逆転を目論む加藤・平岡の前に東スポ杯の覇者が立つ——「孤高の逃げ馬」と「クラシック職人」の逆転劇が実現するか、依里の独走阻止が叶うかが年末最大の見どころだ。",
+          "comment": "東スポ杯制覇のオンユアマークス（依里）に、加藤のスタースポット・ノヴァヴェローチェ（体調次第）と平岡のダノンカンタービレ（エリカ賞撤退・ホープフルS一本化）が挑む年末最大の一戦。加藤は2頭参戦で2位浮上の勢いをG1でも示したいところ——「孤高の逃げ馬」と「クラシック職人」の逆転劇が実現するか、依里の独走阻止が叶うかが年末最大の見どころだ。",
           "classicRoadmapId": null
         }
       ]
@@ -173,16 +156,15 @@
     }
   ],
   "consideration": [
-    { "horse": "フォコンノワール",   "memberId": "aoki",   "note": "11/28 京都2歳S 疲れ取れず回避・次走未定" },
-    { "horse": "ハッピーダイフゴー", "memberId": "kato",   "note": "12月でデビュー検討中" },
+    { "horse": "フォコンノワール",   "memberId": "aoki",   "note": "疲れ取れず回避・次走未定" },
+    { "horse": "ハッピーダイフゴー", "memberId": "kato",   "note": "12月でデビュー検討中（帰厩済）" },
     { "horse": "ウインヴァンガード", "memberId": "hirose", "note": "12月で次走検討中" },
-    { "horse": "リボンロード",       "memberId": "hirose", "note": "12月で次走検討中(帰厩済)" },
-    { "horse": "マルスレジーナ",     "memberId": "hiraoka","note": "12月で次走検討中(帰厩済)" },
     { "horse": "シアルナーレ",       "memberId": "yori",   "note": "1月中山で次走検討中" },
-    { "horse": "ラガリーガ",         "memberId": "hiraoka","note": "1月中山で次走検討中" },
+    { "horse": "ラガリーガ",         "memberId": "kato",   "note": "1月中山で次走検討中" },
     { "horse": "リリカルフレア",     "memberId": "hirose", "note": "年明けクイーンC(G3)が濃厚" },
-    { "horse": "ニクスルーナ",       "memberId": "hirose", "note": "年明けチューリップ賞(G3)が濃厚" },
-    { "horse": "オールシティキング", "memberId": "kato",   "note": "年明けデビュー検討中" }
+    { "horse": "ニクスルーナ",       "memberId": "hirose", "note": "年明けチューリップ賞(G2)が濃厚" },
+    { "horse": "オールシティキング", "memberId": "kato",   "note": "年明けデビュー検討中（帰厩済）" },
+    { "horse": "ベラジオパンテーラ", "memberId": "hirose", "note": "年明けデビュー検討中（骨折から復帰運動中）" }
   ],
   "withdrawn": [
     { "horse": "ノヴァルクス",       "memberId": "hirose", "reason": "骨瘤" },
@@ -190,9 +172,8 @@
     { "horse": "シャンデヴァーグ",   "memberId": "yori",   "reason": "剥離骨折" },
     { "horse": "ジーティーサクラ",   "memberId": "yori",   "reason": "脚部不安" },
     { "horse": "ロジクラウン",       "memberId": "aoki",   "reason": "秋の予定白紙" },
-    { "horse": "チェスティーノ",     "memberId": "yori",   "reason": "ボーンシスト" },
+    { "horse": "チェスティーノ",     "memberId": "yori",   "reason": "歩様の硬さ" },
     { "horse": "シャムリベルク",     "memberId": "hirose", "reason": "跛行→復帰運動中" },
-    { "horse": "ベラジオパンテーラ", "memberId": "hirose", "reason": "骨折" },
     { "horse": "メアグローリア",     "memberId": "kato",   "reason": "骨折→復帰運動中" },
     { "horse": "イルリサット",       "memberId": "aoki",   "reason": "骨折" }
   ]
